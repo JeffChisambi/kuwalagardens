@@ -77,7 +77,7 @@ export default function Home() {
 
           <div className="hero-img-wrap">
             <Reveal variants={scaleUpImg}>
-              <img className="hero-img" src="/images/hero.jpg" alt="GASTRIVA" />
+              <img className="hero-img" src="/images/hero.png" alt="GASTRIVA" />
             </Reveal>
             <div className="badge-rotor">
               <div className="disc">
