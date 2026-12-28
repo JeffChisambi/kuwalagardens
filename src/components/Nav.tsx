@@ -31,8 +31,7 @@ export function Nav() {
       <header className="nav">
         <div className="wrap nav-inner">
           <Link to="/" className="logo" aria-label="GASTRIVA">
-            <span className="logo-mark">G</span>
-            <span className="logo-word">GASTRIVA</span>
+            <img className="logo-img" src="/images/logo.png" alt="GASTRIVA" />
           </Link>
 
           <nav className="nav-links">

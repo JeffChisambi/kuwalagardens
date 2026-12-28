@@ -8,8 +8,7 @@ export function Footer() {
         <div className="footer-grid">
           <Reveal>
             <div className="logo">
-              <span className="logo-mark">G</span>
-              <span className="logo-word">GASTRIVA</span>
+              <img className="logo-img" src="/images/logo.png" alt="GASTRIVA" />
             </div>
             <p className="footer-blurb">
               GASTRIVA celebrates the art of fine dining through thoughtful cuisine, exceptional ingredients, and meaningful hospitality.
