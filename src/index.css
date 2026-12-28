@@ -2,7 +2,7 @@
    GASTRIVA — design system
    Palette recovered from reference screenshots:
    bg #0b0b0a · surface #151514 · border #2c2c2c
-   cream #f2ede3 · lime #d9f24a · teal #273f42
+   cream #f2ede3 · lime #facc10 · teal #273f42
    ============================================================ */
 :root {
   --bg: #0b0b0a;
@@ -12,7 +12,7 @@
   --cream: #f2ede3;
   --cream-dim: #b9b3a6;
   --muted: #8f8b82;
-  --lime: #d9f24a;
+  --lime: #facc10;
   --lime-dark: #0b0b0a;
   --teal: #273f42;
   --serif: 'Playfair Display', Georgia, serif;
