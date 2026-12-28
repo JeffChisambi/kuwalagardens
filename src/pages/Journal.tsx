@@ -15,14 +15,14 @@ export default function Journal() {
         <div className="page-hero-split">
           <Reveal>
             <span className="eyebrow">Notes From Our World</span>
-            <h1 className="h-display">The GASTRIVA Journal</h1>
+            <h1 className="h-display">The Kuwala Journal</h1>
             <p className="script" style={{ marginTop: 18, fontSize: 'clamp(40px, 3.4vw, 58px)' }}>stories &amp; inspiration</p>
             <p className="lead" style={{ marginTop: 22, maxWidth: 560 }}>
               Discover the stories behind our cuisine, the inspiration behind our creations, and the moments that make dining memorable.
             </p>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/journal-hero.jpg" alt="GASTRIVA journal" />
+            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/journal-hero.jpg" alt="Kuwala journal" />
           </Reveal>
         </div>
       </section>
@@ -92,7 +92,7 @@ export default function Journal() {
           <Reveal>
             <p className="script" style={{ fontSize: 'clamp(44px, 4.4vw, 76px)' }}>Stay Inspired. Stay Hungry.</p>
             <p className="lead" style={{ marginTop: 24, marginInline: 'auto' }}>
-              Join us at GASTRIVA and experience the stories behind every plate.
+              Join us at Kuwala and experience the stories behind every plate.
             </p>
             <div className="hero-btns" style={{ justifyContent: 'center', marginTop: 34 }}>
               <Link to="/menu" className="btn btn-lime">Explore Our Menu</Link>

@@ -8,10 +8,10 @@ export function Footer() {
         <div className="footer-grid">
           <Reveal>
             <div className="logo">
-              <img className="logo-img" src="/images/logo.png" alt="GASTRIVA" />
+              <img className="logo-img" src="/images/logo.png" alt="Kuwala" />
             </div>
             <p className="footer-blurb">
-              GASTRIVA celebrates the art of fine dining through thoughtful cuisine, exceptional ingredients, and meaningful hospitality.
+              Kuwala celebrates the art of fine dining through thoughtful cuisine, exceptional ingredients, and meaningful hospitality.
             </p>
             <div className="socials">
               <a href="https://www.framer.com" target="_blank" rel="noreferrer" aria-label="Instagram">
@@ -59,7 +59,7 @@ export function Footer() {
           <Reveal className="footer-col" delay={0.15}>
             <h4>Contact</h4>
             <ul>
-              <li><a href={`mailto:hello@gastriva.example`}>hello@gastriva.example</a></li>
+              <li><a href={`mailto:hello@kuwala.example`}>hello@kuwala.example</a></li>
               <li><a href="tel:+13055550148">+1 (305) 555-0148</a></li>
               <li>18 Seabreeze Avenue, Miami Beach, FL</li>
               <li>33139, USA</li>
@@ -68,7 +68,7 @@ export function Footer() {
         </div>
 
         <div className="footer-giant">
-          <span className="word">GASTRIVA</span>
+          <span className="word">Kuwala</span>
           <span className="line" />
           <span className="script" style={{ fontSize: 'clamp(28px, 2.6vw, 46px)', alignSelf: 'flex-end' }}>
             est. 2026
@@ -76,7 +76,7 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span className="copy">© 2026 GASTRIVA. All Rights Reserved.</span>
+          <span className="copy">© 2026 Kuwala. All Rights Reserved.</span>
           <span className="script">Good Food. Great Company.</span>
         </div>
       </div>

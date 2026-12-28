@@ -30,8 +30,8 @@ export function Nav() {
     <>
       <header className="nav">
         <div className="wrap nav-inner">
-          <Link to="/" className="logo" aria-label="GASTRIVA">
-            <img className="logo-img" src="/images/logo.png" alt="GASTRIVA" />
+          <Link to="/" className="logo" aria-label="Kuwala">
+            <img className="logo-img" src="/images/logo.png" alt="Kuwala" />
           </Link>
 
           <div className="nav-right">

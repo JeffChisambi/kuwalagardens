@@ -21,7 +21,7 @@ export default function Contact() {
             </p>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/dining.jpg" alt="Contact GASTRIVA" />
+            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/dining.jpg" alt="Contact Kuwala" />
           </Reveal>
         </div>
       </section>
@@ -71,7 +71,7 @@ export default function Contact() {
               </div>
             </Reveal>
             <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-              <img className="hours-img" style={{ marginTop: 34 }} src="/images/tabletop.jpg" alt="GASTRIVA" />
+              <img className="hours-img" style={{ marginTop: 34 }} src="/images/tabletop.jpg" alt="Kuwala" />
             </Reveal>
           </div>
 

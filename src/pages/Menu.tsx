@@ -22,7 +22,7 @@ export default function Menu() {
             <Link to="/reservation" className="btn btn-lime" style={{ marginTop: 32 }}>Reserve a Table</Link>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/seafood.jpg" alt="GASTRIVA menu" />
+            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/seafood.jpg" alt="Kuwala menu" />
           </Reveal>
         </div>
       </section>
@@ -72,10 +72,10 @@ export default function Menu() {
 
         <Stagger className="menu-cta-imgs" staggerChildren={0.1}>
           <StaggerItem variants={{ hidden: { opacity: 0, y: 34 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/dining2.jpg" alt="GASTRIVA" />
+            <img src="/images/dining2.jpg" alt="Kuwala" />
           </StaggerItem>
           <StaggerItem variants={{ hidden: { opacity: 0, y: 34 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/med-evening.jpg" alt="GASTRIVA" />
+            <img src="/images/med-evening.jpg" alt="Kuwala" />
           </StaggerItem>
         </Stagger>
       </section>
@@ -85,7 +85,7 @@ export default function Menu() {
         <div style={{ textAlign: 'center', maxWidth: 860, marginInline: 'auto' }}>
           <Reveal>
             <span className="eyebrow">Something Delicious Is Waiting</span>
-            <h2 className="h-section" style={{ marginTop: 16 }}>Explore the flavors of GASTRIVA and make your next visit one to remember.</h2>
+            <h2 className="h-section" style={{ marginTop: 16 }}>Explore the flavors of Kuwala and make your next visit one to remember.</h2>
             <div className="hero-btns" style={{ justifyContent: 'center', marginTop: 34 }}>
               <Link to="/reservation" className="btn btn-lime">Reserve Your Table</Link>
               <Link to="/contact" className="btn btn-outline">Contact Our Team</Link>
