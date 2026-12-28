@@ -34,17 +34,19 @@ export function Nav() {
             <img className="logo-img" src="/images/logo.png" alt="GASTRIVA" />
           </Link>
 
-          <nav className="nav-links">
-            {LINKS.map((l) => (
-              <NavLink key={l.to} to={l.to} end={l.to === '/'} className={({ isActive }) => (isActive ? 'active' : '')}>
-                {l.label}
-              </NavLink>
-            ))}
-          </nav>
+          <div className="nav-right">
+            <nav className="nav-links">
+              {LINKS.map((l) => (
+                <NavLink key={l.to} to={l.to} end={l.to === '/'} className={({ isActive }) => (isActive ? 'active' : '')}>
+                  {l.label}
+                </NavLink>
+              ))}
+            </nav>
 
-          <Link to="/reservation" className="btn btn-lime nav-cta">
-            Reserve a Table
-          </Link>
+            <Link to="/reservation" className="btn btn-lime nav-cta">
+              Reserve a Table
+            </Link>
+          </div>
 
           <button className={`burger ${open ? 'open' : ''}`} aria-label="Open menu" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
             <span />
