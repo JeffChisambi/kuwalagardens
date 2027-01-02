@@ -18,11 +18,11 @@ export default function Reservation() {
             <h1 className="h-display">Reserve Your Table</h1>
             <p className="script" style={{ marginTop: 18, fontSize: 'clamp(40px, 3.4vw, 58px)' }}>see you soon</p>
             <p className="lead" style={{ marginTop: 22, maxWidth: 560 }}>
-              Make time for great food, meaningful conversations, and an unforgettable dining experience at Kuwala.
+              Make time for great food, meaningful conversations, and an unforgettable dining experience at KUWALA.
             </p>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/interior.jpg" alt="Reserve a table at Kuwala" />
+            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/interior.jpg" alt="Reserve a table at KUWALA" />
           </Reveal>
         </div>
       </section>

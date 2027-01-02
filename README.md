@@ -1,6 +1,6 @@
-# GASTRIVA — Mediterranean Fine Dining
+# KUWALA — Mediterranean Fine Dining
 
-A faithful recreation of the **GASTRIVA** restaurant website (Mediterranean fine dining in Miami Beach), built with **React + TypeScript + Vite** and **Framer Motion** for the animation layer.
+A faithful recreation of the **KUWALA** restaurant website (Mediterranean fine dining in Miami Beach), built with **React + TypeScript + Vite** and **Framer Motion** for the animation layer.
 
 ## Pages
 

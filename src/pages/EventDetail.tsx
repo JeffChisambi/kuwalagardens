@@ -59,7 +59,7 @@ export default function EventDetail({ slug }: { slug: string }) {
             <dl>
               <div><dt>Date</dt><dd>{ev.date}</dd></div>
               <div><dt>Time</dt><dd>{ev.time}</dd></div>
-              <div><dt>Venue</dt><dd>Kuwala Restaurant</dd></div>
+              <div><dt>Venue</dt><dd>KUWALA Restaurant</dd></div>
               <div><dt>Location</dt><dd>Miami Beach, Florida</dd></div>
               <div><dt>Reservations</dt><dd>Required</dd></div>
             </dl>

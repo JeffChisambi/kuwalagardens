@@ -29,7 +29,7 @@ const CELEBRATE = [
   },
   {
     t: 'Enjoy at Home',
-    p: 'Bring the Kuwala experience home with a selection of dishes prepared fresh for you.',
+    p: 'Bring the KUWALA experience home with a selection of dishes prepared fresh for you.',
     btn: 'Explore Takeaway',
     to: '/menu',
     img: '/images/takeaway.webp',
@@ -49,7 +49,7 @@ export default function Home() {
       {/* ===== HERO ===== */}
       <section className="hero wrap">
         <motion.div className="hero-word" variants={stagger(0.07, 0.1)} initial="hidden" animate="visible">
-          {'Kuwala'.split('').map((ch, i) => (
+          {'KUWALA'.split('').map((ch, i) => (
             <motion.span key={i} className="ch" variants={letterUp} custom={i}>
               {ch}
             </motion.span>
@@ -77,7 +77,7 @@ export default function Home() {
 
           <div className="hero-img-wrap">
             <Reveal variants={scaleUpImg}>
-              <img className="hero-img" src="/images/hero.png" alt="Kuwala" />
+              <img className="hero-img" src="/images/hero.png" alt="KUWALA" />
             </Reveal>
             <div className="badge-rotor">
               <div className="disc">
@@ -87,7 +87,7 @@ export default function Home() {
                   </defs>
                   <circle cx="75" cy="75" r="56" fill="none" stroke="#0b0b0a" strokeWidth="2" strokeDasharray="4 6" />
                   <text>
-                    <textPath href="#c">Kuwala · MIAMI BEACH · MEDITERRANEAN FINE DINING · </textPath>
+                    <textPath href="#c">KUWALA · MIAMI BEACH · MEDITERRANEAN FINE DINING · </textPath>
                   </text>
                 </svg>
               </div>
@@ -114,12 +114,12 @@ export default function Home() {
             <img className="philo-img r" src="/images/fish.jpg" alt="" />
           </div>
           <Reveal>
-            <span className="eyebrow">Welcome to Kuwala</span>
+            <span className="eyebrow">Welcome to KUWALA</span>
             <h2 className="h-section" style={{ marginTop: 16, maxWidth: 900, marginInline: 'auto' }}>
               Where Every Meal Becomes a Memory
             </h2>
             <p className="lead" style={{ marginTop: 26 }}>
-              At Kuwala, dining is more than simply enjoying a meal. It is an experience shaped by exceptional flavors, thoughtful details, and genuine hospitality. Inspired by the Mediterranean lifestyle, our kitchen celebrates fresh ingredients, authentic traditions, and contemporary creativity.
+              At KUWALA, dining is more than simply enjoying a meal. It is an experience shaped by exceptional flavors, thoughtful details, and genuine hospitality. Inspired by the Mediterranean lifestyle, our kitchen celebrates fresh ingredients, authentic traditions, and contemporary creativity.
             </p>
             <Link to="/about" className="btn-link">Discover Our Story</Link>
           </Reveal>
@@ -200,7 +200,7 @@ export default function Home() {
           </StaggerItem>
           <StaggerItem variants={fadeSlideR}>
             <p className="lead">
-              Whether it is an intimate dinner, a special celebration, or a spontaneous evening with friends, Kuwala creates the perfect setting for meaningful moments.
+              Whether it is an intimate dinner, a special celebration, or a spontaneous evening with friends, KUWALA creates the perfect setting for meaningful moments.
             </p>
           </StaggerItem>
         </Stagger>

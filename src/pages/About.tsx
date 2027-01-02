@@ -25,10 +25,10 @@ export default function About() {
         </Reveal>
         <Stagger className="about-hero-imgs" staggerChildren={0.12}>
           <StaggerItem variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/chef-table.jpg" alt="Kuwala" />
+            <img src="/images/chef-table.jpg" alt="KUWALA" />
           </StaggerItem>
           <StaggerItem variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/herbs.jpg" alt="Kuwala" />
+            <img src="/images/herbs.jpg" alt="KUWALA" />
           </StaggerItem>
         </Stagger>
       </section>
@@ -38,13 +38,13 @@ export default function About() {
         <div style={{ position: 'relative' }}>
           <Stagger className="sec-head sec-head-center" staggerChildren={0.1}>
             <StaggerItem>
-              <span className="eyebrow">The Kuwala Philosophy</span>
+              <span className="eyebrow">The KUWALA Philosophy</span>
               <h2 className="h-section" style={{ marginTop: 16 }}>A Restaurant with a Story to Tell</h2>
               <p className="script" style={{ marginTop: 14, fontSize: 'clamp(40px, 3.4vw, 58px)' }}>a simple belief</p>
             </StaggerItem>
             <StaggerItem variants={up}>
               <p className="lead" style={{ maxWidth: 760, textAlign: 'center' }}>
-                Kuwala was created around a simple belief: the best dining experiences bring people together. Inspired by the rich culinary heritage of the Mediterranean, we bring together fresh ingredients, thoughtful preparation, and a contemporary approach to hospitality.
+                KUWALA was created around a simple belief: the best dining experiences bring people together. Inspired by the rich culinary heritage of the Mediterranean, we bring together fresh ingredients, thoughtful preparation, and a contemporary approach to hospitality.
               </p>
             </StaggerItem>
           </Stagger>
@@ -106,14 +106,14 @@ export default function About() {
       <section className="section-pad wrap">
         <div className="exp-grid">
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/interior.jpg" alt="The Kuwala experience" />
+            <img src="/images/interior.jpg" alt="The KUWALA experience" />
           </Reveal>
           <Reveal>
-            <span className="eyebrow">The Kuwala Experience</span>
+            <span className="eyebrow">The KUWALA Experience</span>
             <h2 className="h-section" style={{ marginTop: 16 }}>An Atmosphere Made for Connection</h2>
             <p className="script" style={{ marginTop: 14, fontSize: 'clamp(40px, 3.4vw, 58px)' }}>be our guest</p>
             <p className="lead" style={{ marginTop: 24 }}>
-              Warm lighting, considered interiors, attentive service, and a welcoming atmosphere create a setting where every guest can feel at home. Whether you are joining us for a quiet dinner or celebrating with friends, there is always a place for you at Kuwala.
+              Warm lighting, considered interiors, attentive service, and a welcoming atmosphere create a setting where every guest can feel at home. Whether you are joining us for a quiet dinner or celebrating with friends, there is always a place for you at KUWALA.
             </p>
             <Link to="/reservation" className="btn btn-lime" style={{ marginTop: 30 }}>Come Be Part of Our Story</Link>
           </Reveal>

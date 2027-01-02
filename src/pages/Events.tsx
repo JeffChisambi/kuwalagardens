@@ -20,7 +20,7 @@ export default function Events() {
             </p>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/med-evening.jpg" alt="Kuwala events" />
+            <img className="page-hero-img" style={{ marginTop: 0 }} src="/images/med-evening.jpg" alt="KUWALA events" />
           </Reveal>
         </div>
       </section>
@@ -30,7 +30,7 @@ export default function Events() {
         <Stagger className="sec-head" staggerChildren={0.1}>
           <StaggerItem>
             <span className="eyebrow">Upcoming Events</span>
-            <h2 className="h-section" style={{ marginTop: 16 }}>What’s On at Kuwala</h2>
+            <h2 className="h-section" style={{ marginTop: 16 }}>What’s On at KUWALA</h2>
           </StaggerItem>
           <StaggerItem variants={{ hidden: { opacity: 0, x: 40 }, visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: EASE } } }}>
             <p className="lead">Reservations required for all events.</p>
@@ -71,11 +71,11 @@ export default function Events() {
       <section className="section-pad wrap">
         <div className="exp-grid">
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img src="/images/tabletop.jpg" alt="Private events at Kuwala" />
+            <img src="/images/tabletop.jpg" alt="Private events at KUWALA" />
           </Reveal>
           <Reveal>
             <span className="eyebrow">Private Events</span>
-            <h2 className="h-section" style={{ marginTop: 16 }}>Celebrate Something Special at Kuwala</h2>
+            <h2 className="h-section" style={{ marginTop: 16 }}>Celebrate Something Special at KUWALA</h2>
             <p className="script" style={{ marginTop: 14, fontSize: 'clamp(40px, 3.4vw, 58px)' }}>made around you</p>
             <p className="lead" style={{ marginTop: 24 }}>
               Planning a birthday, private dinner, or special gathering? Let our team help create an experience worth remembering.
@@ -102,7 +102,7 @@ export default function Events() {
             </div>
           </Reveal>
           <Reveal variants={{ hidden: { opacity: 0, y: 40, scale: 0.98 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: EASE } } }}>
-            <img className="hours-img" src="/images/winter.jpg" alt="Kuwala" />
+            <img className="hours-img" src="/images/winter.jpg" alt="KUWALA" />
           </Reveal>
         </div>
       </section>

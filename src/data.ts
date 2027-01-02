@@ -147,10 +147,10 @@ export const POSTS: Post[] = [
     img: '/images/herbs.jpg',
     body: [
       { p: 'There is something special about Mediterranean cuisine. It celebrates freshness, simplicity, and the natural beauty of ingredients.' },
-      { h: 'The Beauty of Seasonal Ingredients', p: 'At Kuwala, we believe exceptional dishes begin with exceptional ingredients. Fresh vegetables, aromatic herbs, carefully selected seafood, and quality produce create the foundation of our cooking.' },
+      { h: 'The Beauty of Seasonal Ingredients', p: 'At KUWALA, we believe exceptional dishes begin with exceptional ingredients. Fresh vegetables, aromatic herbs, carefully selected seafood, and quality produce create the foundation of our cooking.' },
       { h: 'Tradition Meets Creativity', p: 'Our culinary approach respects traditional techniques while embracing modern ideas. Every recipe is an opportunity to create something familiar yet distinctive.' },
       { h: 'Food Is Better When Shared', p: 'The Mediterranean table is about connection. It is a place where friends gather, stories unfold, and every meal becomes a reason to celebrate.' },
-      { p: 'At Kuwala, we invite you to experience the Mediterranean spirit, one memorable dish at a time.' },
+      { p: 'At KUWALA, we invite you to experience the Mediterranean spirit, one memorable dish at a time.' },
     ],
   },
   {
@@ -158,10 +158,10 @@ export const POSTS: Post[] = [
     cat: 'Behind the Scenes',
     date: 'October 8, 2026',
     title: 'Behind the Kitchen: The Art of Creating a Signature Dish',
-    excerpt: 'Step inside our kitchen and discover the creativity, precision, and passion behind every Kuwala signature creation.',
+    excerpt: 'Step inside our kitchen and discover the creativity, precision, and passion behind every KUWALA signature creation.',
     img: '/images/plating.jpg',
     body: [
-      { p: 'Every signature dish at Kuwala begins long before it reaches the table. It starts with a conversation in the kitchen, a single ingredient at its peak, and a question about what it could become.' },
+      { p: 'Every signature dish at KUWALA begins long before it reaches the table. It starts with a conversation in the kitchen, a single ingredient at its peak, and a question about what it could become.' },
       { h: 'From Idea to First Tasting', p: 'Our chefs test, taste, and refine each idea over several weeks. Small changes in texture, acidity, or temperature can transform how a plate feels, so nothing is rushed.' },
       { h: 'Precision in Every Detail', p: 'Once a dish is ready, every element is documented and practiced until it can be served with the same care on a busy Saturday night as on a quiet Tuesday afternoon.' },
       { p: 'The result is a plate that feels effortless to our guests, built on countless hours of patience and craft behind the kitchen doors.' },
@@ -240,7 +240,7 @@ export const EVENTS: EventItem[] = [
     body: [
       { p: 'Take a seat at the heart of our kitchen for an evening of signature creations, served and explained by the chefs who made them.' },
       { h: 'Stories From the Pass', p: 'Each course arrives with the story behind it, from the ingredient that inspired it to the techniques that bring it to life.' },
-      { h: 'An Intimate Setting', p: 'With only twelve seats available, the Chef’s Table offers a rare, personal look at how Kuwala cooks.' },
+      { h: 'An Intimate Setting', p: 'With only twelve seats available, the Chef’s Table offers a rare, personal look at how KUWALA cooks.' },
     ],
   },
   {
