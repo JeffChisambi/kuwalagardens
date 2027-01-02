@@ -48,6 +48,12 @@ export default function Home() {
     <div className="page">
       {/* ===== HERO ===== */}
       <section className="hero wrap">
+        {/* Background hero video (Ken Burns loop of the garden image) */}
+        <video className="hero-bg-video" autoPlay muted loop playsInline poster="/images/hero-bg.jpg">
+          <source src="/video/hero-bg.mp4" type="video/mp4" />
+        </video>
+        <div className="hero-bg-overlay" />
+
         <motion.div className="hero-word" variants={stagger(0.07, 0.1)} initial="hidden" animate="visible">
           {'KUWALA'.split('').map((ch, i) => (
             <motion.span key={i} className="ch" variants={letterUp} custom={i}>
@@ -77,7 +83,7 @@ export default function Home() {
 
           <div className="hero-img-wrap">
             <Reveal variants={scaleUpImg}>
-              <img className="hero-img" src="https://img1.wsimg.com/isteam/ip/f7101173-a516-459c-b77e-9e39a6475436/blob-83428cf.png" alt="Kuwala Gardens" />
+              <img className="hero-img" src="/images/hero-bg.jpg" alt="Kuwala Gardens" />
             </Reveal>
             <div className="badge-rotor">
               <div className="disc">
