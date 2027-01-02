@@ -77,7 +77,7 @@ export default function Home() {
 
           <div className="hero-img-wrap">
             <Reveal variants={scaleUpImg}>
-              <img className="hero-img" src="/images/hero.png" alt="KUWALA" />
+              <img className="hero-img" src="https://img1.wsimg.com/isteam/ip/f7101173-a516-459c-b77e-9e39a6475436/blob-83428cf.png" alt="Kuwala Gardens" />
             </Reveal>
             <div className="badge-rotor">
               <div className="disc">
